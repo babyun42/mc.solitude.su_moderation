@@ -1,0 +1,7 @@
+The bundled Vosk API (0.3.45), vosk-model-small-ru-0.22 and
+vosk-model-small-en-us-0.15 are distributed under the Apache License, Version 2.0.
+US English model: Copyright 2020 Alpha Cephei Inc.
+
+Vosk API: https://github.com/alphacep/vosk-api
+Models: https://alphacephei.com/vosk/models
+License: LICENSE-Apache-2.0.txt

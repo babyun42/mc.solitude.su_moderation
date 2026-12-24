@@ -1,0 +1,8 @@
+Minecraft Ten font cyrillic (minecraft-ten-font-cyrillic.ttf) is included unchanged.
+See minecraft-ten-copyright.txt for authorship. CC BY-SA 3.0:
+https://creativecommons.org/licenses/by-sa/3.0/
+
+IBM Plex Sans: static 400 and 650 instances of the Latin and Cyrillic
+web fonts from the Solitude site, converted to TrueType. See plex-ofl.txt.
+
+The Solitude wordmark uses Minecraft Rus by BOGDAN Software.

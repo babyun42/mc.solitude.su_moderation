@@ -1,0 +1,7 @@
+{
+  "providers": [
+    { "type": "ttf", "file": "solitude_moderation:plex-latin-400.ttf", "shift": [0, 0.3], "size": 10.0, "oversample": 4.0 },
+    { "type": "ttf", "file": "solitude_moderation:plex-cyrillic-400.ttf", "shift": [0, 0.3], "size": 10.0, "oversample": 4.0 },
+    { "type": "reference", "id": "minecraft:default" }
+  ]
+}

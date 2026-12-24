@@ -1,0 +1,101 @@
+import java.nio.file.Files
+import java.nio.file.StandardCopyOption
+import java.security.MessageDigest
+
+plugins {
+    id 'net.fabricmc.fabric-loom' version '1.19.7'
+}
+
+group = 'su.solitude.moderation'
+version = '0.1'
+
+repositories {
+    mavenCentral()
+    maven {
+        url = 'https://maven.terraformersmc.com/releases/'
+        content { includeGroup 'com.terraformersmc' }
+    }
+    maven {
+        url = 'https://maven.maxhenkel.de/repository/public'
+        content { includeGroup 'de.maxhenkel.voicechat' }
+    }
+    maven {
+        url = 'https://repo.plasmoverse.com/releases'
+        content {
+            includeGroupByRegex 'su\\.plo\\.voice(\\..*)?'
+            includeGroup 'su.plo.slib'
+        }
+    }
+}
+
+dependencies {
+    minecraft 'com.mojang:minecraft:26.3'
+    implementation 'net.fabricmc:fabric-loader:0.20.1'
+    implementation 'net.fabricmc.fabric-api:fabric-api:0.169.0+26.3'
+    compileOnly('com.terraformersmc:modmenu:21.0.1') { transitive = false }
+    compileOnly('de.maxhenkel.voicechat:voicechat-api:2.6.27') { transitive = false }
+    compileOnly('su.plo.voice.api:client:2.2.0-beta.3') { transitive = false }
+    compileOnly('su.plo.voice.api:common:2.2.0-beta.3') { transitive = false }
+    compileOnly('su.plo.voice:protocol:2.2.0-beta.3') { transitive = false }
+    compileOnly('su.plo.slib:api-common:2.1.0') { transitive = false }
+    implementation('com.alphacephei:vosk:0.3.45') { transitive = false }
+    include 'com.alphacephei:vosk:0.3.45'
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_25
+    targetCompatibility = JavaVersion.VERSION_25
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 25
+    options.encoding = 'UTF-8'
+}
+
+def voiceModel = { String language, String name, String checksum ->
+    def archive = layout.buildDirectory.file("voice-model/${name}.zip")
+    def modelUrl = "https://raw.githubusercontent.com/kercre123/vosk-models/main/${name}.zip".toString()
+    tasks.register("download${language}VoiceModel") {
+        inputs.property('checksum', checksum)
+        inputs.property('modelUrl', modelUrl)
+        outputs.file(archive)
+        doLast {
+            def target = archive.get().asFile
+            def isExpectedModel = { File file ->
+                if (!file.isFile()) return false
+                def digest = MessageDigest.getInstance('SHA-256')
+                file.withInputStream { stream ->
+                    byte[] buffer = new byte[65536]
+                    int count
+                    while ((count = stream.read(buffer)) != -1) digest.update(buffer, 0, count)
+                }
+                return digest.digest().encodeHex().toString() == checksum
+            }
+            if (isExpectedModel(target)) return
+            target.parentFile.mkdirs()
+            def temporary = new File(target.parentFile, target.name + '.part')
+            try {
+                def connection = new URI(modelUrl).toURL().openConnection()
+                connection.connectTimeout = 15000
+                connection.readTimeout = 30000
+                connection.inputStream.withCloseable { input -> temporary.withOutputStream { input.transferTo(it) } }
+                if (!isExpectedModel(temporary)) throw new GradleException("${language} voice model checksum mismatch")
+                Files.move(temporary.toPath(), target.toPath(), StandardCopyOption.REPLACE_EXISTING)
+            } finally {
+                temporary.delete()
+            }
+        }
+    }
+}
+
+def russian = voiceModel('Russian', 'vosk-model-small-ru-0.22', '961d5ff98a17f4aa6de69864d0aa71fa5bac682301d2b5d17a3f24c5c99a46d4')
+def english = voiceModel('English', 'vosk-model-small-en-us-0.15', '30f26242c4eb449f948e42cb302dd7a686cb29a3423a8367f99ff41780942498')
+
+processResources {
+    from([russian, english]) { into 'assets/solitude_moderation/voice' }
+    def modVersion = project.version
+    inputs.property 'version', modVersion
+    filesMatching('fabric.mod.json') {
+        expand version: modVersion
+    }
+}

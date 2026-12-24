@@ -1,0 +1,6 @@
+{
+  "providers": [
+    { "type": "ttf", "file": "solitude_moderation:minecraft-ten-font-cyrillic.ttf", "shift": [0, 3], "size": 10.0, "oversample": 4.0 },
+    { "type": "reference", "id": "solitude_moderation:dungeons_label" }
+  ]
+}

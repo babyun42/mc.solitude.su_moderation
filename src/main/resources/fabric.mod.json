@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "solitude_moderation",
+  "version": "${version}",
+  "name": "Solitude Moderation",
+  "description": "Клиентские подсказки для модераторов 42.solitude.su",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["su.solitude.moderation.SolitudeModeration"],
+    "modmenu": ["su.solitude.moderation.SolitudeModMenu"],
+    "voicechat": ["su.solitude.moderation.SimpleVoiceChatHook"]
+  },
+  "mixins": ["solitude_moderation.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": ">=0.169.0+26.3"
+  },
+  "suggests": {
+    "modmenu": ">=21.0.0"
+  }
+}

@@ -1,0 +1,37 @@
+# Gradle, Fabric Loom and local builds
+.gradle/
+build/
+out/
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+*.zip
+
+# Minecraft client and local moderation data
+/run/
+/mods/
+/config/
+/.solitude-moderation/
+/logs/
+/screenshots/
+/crash-reports/
+*.log
+hs_err_pid*
+*.hprof
+solitude-moderation.json
+solitude-feedback.json
+solitude-afk-history.json
+
+# Local tools and editor settings
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.env
+.env.*
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db

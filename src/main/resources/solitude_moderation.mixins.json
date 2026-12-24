@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "su.solitude.moderation.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["ChatComponentMixin", "ChatListenerMixin", "ChatScreenMixin", "GuiGraphicsExtractorMixin", "BossHealthOverlayMixin", "SoundEngineMixin", "PlayerTabOverlayAccessor",
+    "SimpleVoiceStateMixin", "SimpleVoiceInputMixin", "PlayerMenuMixin",
+    "GlassRendererMixin", "GlassWidgetMixin", "GlassTooltipMixin", "SliderAccessor", "FontAccessor"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

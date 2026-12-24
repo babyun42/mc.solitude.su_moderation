@@ -1,0 +1,1136 @@
+{
+  "examples": {
+    "bcbfc3b5a44cacb804ca741b9431ae652258d3b5c1cbd4031f369e0dcb22cdef": {
+      "score": -2,
+      "repeated": false
+    },
+    "8b227c4a0cb5760c78255e54a8b3827280002395267d957465b9895d18b729a6": {
+      "score": -2,
+      "repeated": false
+    },
+    "71fdd069320aa1e01b470a50a4298d7c02c5903166c73b9fd97a6c603e1047cc": {
+      "score": -2,
+      "repeated": false
+    },
+    "bc626792054699eb51f5a97758e4772b0da6dd5fbdfcf53ae2f92fad9dbde855": {
+      "score": 1,
+      "repeated": false
+    },
+    "f88b63f083885a73476a94dc75747d3426a8f88f74355cb68ab25e3eb3100579": {
+      "score": 2,
+      "repeated": false
+    },
+    "8b15a20fb8ef1fae67c39d278a80946b1f791bc3dc3c7228d6fbef86fd00e8be": {
+      "score": 1,
+      "repeated": false
+    },
+    "4bf0f171dcade6285ab092e10534ef76763a9c4f05284a95851586e77397d51b": {
+      "score": 1,
+      "repeated": false
+    },
+    "ebad27c33daefb6bd86bef69223d547dacf68a24e4e6a529006073d91dcfb1ea": {
+      "score": 1,
+      "repeated": false
+    },
+    "4309c1c5b47822994b196b2af2f4687cf2dcaa84b88ec42bb9a7b0e892aacb99": {
+      "score": 1,
+      "repeated": false
+    },
+    "500f5d8c945b55f9cb694295b64db725dbc26f303adf8f62ee3ea8892c7d9e48": {
+      "score": 1,
+      "repeated": false
+    },
+    "e19d344d91b1f95a6129bb2d65b3a852dd70f14d0720c06eedfea58742159871": {
+      "score": -2,
+      "repeated": false
+    },
+    "d91cef09d7780b6a9cdf2c1ecb0d06b2899667a475bbf4e08ce4370037dbbba9": {
+      "score": 2,
+      "repeated": false
+    },
+    "6cd5bb2ec43a63fa7bfd0a8ddfc02f73214953c30f27ca613e53041d107e6352": {
+      "score": -2,
+      "repeated": false
+    },
+    "58db68a06f95a38872646d5c13dcac9eef92493b30f306b2064cf0ef6c270b9d": {
+      "score": -2,
+      "repeated": false
+    },
+    "8a2bead753f8d5e85cf02507c2635d8bc2ba2a5164742185d9cea82a83e3fe63": {
+      "score": -2,
+      "repeated": false
+    },
+    "07552c3ce5a9d82fb48430344e43e36601ffa8c96b6d84c9fc821bb39b398624": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "b8d164428e793c42ccd1fd7bb75828ff9d1f71f6ac23a1230e91cd38f417505c": {
+      "score": 1,
+      "repeated": false,
+      "observed": "MUTE"
+    },
+    "9a66db4a695955176923befacc3a27f8f541c94a930f9dcefaf5a927b7274622": {
+      "score": 2,
+      "repeated": true,
+      "observed": "WARN"
+    },
+    "70104648a0505eaee8d0cab63386947ac9b34091428b429ea2317017f65c447e": {
+      "score": 1,
+      "repeated": false,
+      "observed": "MUTE"
+    },
+    "a74842d31892f4e8cee5a2905b9ac0d6740727541a79b9b43efb321b62d1ca21": {
+      "score": -2,
+      "repeated": false
+    },
+    "7747c484b442350f03b11b5bee249cb53a28ac180cc808992e87ebbd20d3305b": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "d8f233dac1acc439a908df7cc11d436b6ff98d94cd0bd7fe7f7162bf0d12df56": {
+      "score": -2,
+      "repeated": false
+    },
+    "8bac3562cbe8ad618155f600044bfa48a5d102711658a59771e7a0e056de55ff": {
+      "score": 1,
+      "repeated": false,
+      "observed": "MUTE"
+    },
+    "2e0bf4305f4cfe5a97ad51b2900ccea5d9e25ec58fed1fef1188d601583bf7c2": {
+      "score": -2,
+      "repeated": false
+    },
+    "7884273e0a30aa5e678ced84711035ec7940709dc514e203ba298f16b13c37c8": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "353cedf8d69943e7faceed10fbdc57e47f6a9e4d6e285dc9c25b570de43257eb": {
+      "score": 1,
+      "repeated": true,
+      "observed": "WARN",
+      "edits": {
+        "mod  warn Не воспроизводите музыку в голосовом чате": {
+          "action": "WARN",
+          "duration": "",
+          "reason": "сделай микро тише"
+        }
+      }
+    },
+    "5328640faa80a3106032cc9ae1548def140c587e0b5cc0be1c8640d3218f8f4c": {
+      "score": -2,
+      "repeated": false
+    },
+    "1bce5de4f41ea4b55faa2969a9b1a4221f43c1a7635687b46be2bf32755ddf5f": {
+      "score": -2,
+      "repeated": false
+    },
+    "7ddff56cd03a5eecf18019e06438271d881da24dd73a1abf20bf61c3ffce7ac4": {
+      "score": 0,
+      "repeated": true
+    },
+    "521bc0bb77a84708e6611cb04e4b651f7157a817c70807d3e42a8fe9482986f3": {
+      "score": -2,
+      "repeated": false
+    },
+    "48301e29ea6cb806bb1fe909f48a38f68bf4c3d25c64af6bd80560a01bdf5fb1": {
+      "score": -2,
+      "repeated": false
+    },
+    "c206664c4b1a20c15eea7172588fcb2511b88171b5f7c7827126f033575ae162": {
+      "score": -2,
+      "repeated": false
+    },
+    "704f795e11433e36edeb749f3d8645c16feb85b59b9dbea6fcff78e89e2dd87e": {
+      "score": 1,
+      "repeated": true,
+      "observed": "WARN",
+      "edits": {
+        "mod  warn Не воспроизводите музыку в голосовом чате": {
+          "action": "WARN",
+          "duration": "",
+          "reason": "сделай микро тише"
+        }
+      }
+    },
+    "8dfdc87f646d7e2b81434096b81ebd8bffc3dd14735d816a0fd9f63c7a09902d": {
+      "score": -2,
+      "repeated": false
+    },
+    "bfedd64ff73120d893c2ede07c766fb3f8afc782febf356574b2483e0402c38d": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "1ecf64bd4e2e7da8ba08f110202b043a2c50d442f43985a899e001916de8cbc7": {
+      "score": 0,
+      "repeated": true
+    },
+    "a299f0995b239e1cf93893f91f07e9db608bbf8bd5b989369f2887179466d977": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "b44b1cdcfd8fb68fb54fedf8ddede878bb6c9e00ba1820919d0273f13737dad8": {
+      "score": -1,
+      "repeated": false
+    },
+    "a700c3c6d40a464fbe26b735e339e61821b16867a40ad8cfae0ff8d6e3e42a1f": {
+      "score": -2,
+      "repeated": false
+    },
+    "709b3da8b968b094dbc820112f62bc9f0d36bc520b0a1e3a9dd670eed40274cd": {
+      "score": -2,
+      "repeated": false
+    },
+    "e341ac53c4116fa17858930a67a92892e6d23411e9d5c92e4de83b1f2c5eb539": {
+      "score": -2,
+      "repeated": false
+    },
+    "709263f025631fa9982ee07583139ff068196d03023e2247d874e161330a497f": {
+      "score": -2,
+      "repeated": false
+    },
+    "0f17efe43a27bc69b3c3c2dc6cff649e348cd7d33208e3425a0d3ee6b351bd00": {
+      "score": 1,
+      "repeated": false,
+      "observed": "MUTE"
+    },
+    "417c1680808bcb69c67812438b76488029fa90ef467217837c39c0144f7b6bf9": {
+      "score": 1,
+      "repeated": true,
+      "observed": "WARN"
+    },
+    "68072e403de1e08f58f117a1466b69a857a31aec1f12ac2be27f1f95ba69c8fa": {
+      "score": 1,
+      "repeated": false,
+      "observed": "MUTE"
+    },
+    "64f98d6829d62a9706665bde83aa3764acd145238492de3c79ab460f66f07858": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "419ce6d222cf205785459a6a981284c22a9d74f6ac304e7ba93d034db48c5536": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "f9d396ae3bc4dac0d58df3a6a5752394e1239d2c5715337789910912928348bd": {
+      "score": -2,
+      "repeated": false
+    },
+    "e561bab6f64b85e9e90502f2c7e412c0b35366b77e327e6622119abf49abfbc9": {
+      "score": 1,
+      "repeated": true,
+      "observed": "WARN"
+    },
+    "1e58a63f6479643e18b089768d25665cf664697a9d2b171bbec94138bbc4e577": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "4103ca9947994a43c1cdd4a9b9a3d5c3c340e66f5cd526e96683ae40996b5733": {
+      "score": -2,
+      "repeated": false
+    },
+    "e7c53e2f8805adf7ea694785ed58d711d8cb1c94ebc99b5da1d51d528fe6e17c": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "2ea7e1cf94d690ee4b695099ae52524226987c7d7ba842a13c51ecf45fe97924": {
+      "score": -2,
+      "repeated": false
+    },
+    "da4f397eed0d488f26bbe56b0a6a63f2bc0769c5d4fe59459a875f89a29b84ea": {
+      "score": 0,
+      "repeated": true
+    },
+    "4e46d32b620e3dc41ba87e051ff356d2805b1d700ac212c27c4f705a19fbae73": {
+      "score": 1,
+      "repeated": true,
+      "observed": "WARN"
+    },
+    "6913bf11c475358e779a6d33d5349595d456c0691f0f45d46fbc7b0be18bcd78": {
+      "score": -2,
+      "repeated": false
+    },
+    "0020f0191fd777ef9056908d1207756588400608b4729be885afe2b73c5b16f3": {
+      "score": 1,
+      "repeated": true,
+      "observed": "WARN"
+    },
+    "3b9b7993c33d7aeef2334517b7d4fdfd99b0c1e67142245e9cebab871734eb4c": {
+      "score": 1,
+      "repeated": true,
+      "observed": "MUTE"
+    },
+    "75776a5915aebb6203df4b5c53cbacc57e599ec2783661d5950a55c322a5bea3": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "f058c33ed5b3aa4fcc36c471258f5f306ba556469e5d275df21b612de25fd55f": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "8eacead11692b4c932cff60566ea950f0647ae8c63eb905366c55c77ed230ad3": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "feb52316891e2681cd433f1c7a242616237d63a28b96e17b6dfb12fd02548747": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "c0519777341688c17f3862f70dca8c35705ad92befbfd9bf000c70251b323173": {
+      "score": -2,
+      "repeated": false
+    },
+    "cf4dc18783c29bb877b685d235c01fdbe37d085ea5fbed123f9ad06de399b32f": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "7cbccdbe3a5b349d30d2e4ce84f7129628163daaf414daf4abc0e9a085541bbb": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "8656b92a966fd94752f1e22ec7e165fa8f6ca3ed566af29ceeb8b4f941e1ae3d": {
+      "score": -2,
+      "repeated": false
+    },
+    "1f0cdb4a95de0f15fed067482ec7d49ba2038b8dd7d2d0da4aa0ea44846bdabd": {
+      "score": -2,
+      "repeated": false
+    },
+    "687e5166d04e2c08d800fd3e83abe652688626c5b0feb0c8c49183535976615a": {
+      "score": -2,
+      "repeated": false
+    },
+    "9549f125e8db5defddeefb0af51ac2ec03cf119ac8e8f4e675b5a2842036cae8": {
+      "score": -2,
+      "repeated": false
+    },
+    "0fa1c4431d6ace22793ba1ed855e28bdf6ff75f6016c98bf00e493dd06f28854": {
+      "score": 0,
+      "repeated": true
+    },
+    "d39e16e1613951cc402aa91976182f799d63936a26008e64374f47316bf9f9e5": {
+      "score": -2,
+      "repeated": false
+    },
+    "08762a2b772854e6446ec57e15c6d28da762e1be136f5ec21bf3ca5be60b2793": {
+      "score": 1,
+      "repeated": false,
+      "observed": "MUTE"
+    },
+    "c76ec43785de7ce074ed5788bcaf27e812b1fab1a7350941f0a0457f6f11d1ba": {
+      "score": 1,
+      "repeated": false,
+      "observed": "MUTE"
+    },
+    "0fa3c4d7e221add67a9f8b2e3de3b4a6403a0044d90c133a169cf9a78e09c693": {
+      "score": 1,
+      "repeated": true,
+      "observed": "WARN"
+    },
+    "cacd42bd40b8d2bf3487acaf2ba1fdd3f35674c32036d29814c2c524e6689971": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "eef1ff22986a67aaa643e1c9404411c732bd6cc382c261800922fb49d17cf5a9": {
+      "score": 0,
+      "repeated": true
+    },
+    "b8132373caf5cfc9c655dbd5dbafac70881ebaaa1bc6345d62802c3c3079181c": {
+      "score": 2,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "003701a40314a6a91b4b852ff51cfee195b0853c8b2fc29d7703653e5028b946": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "1a14e0f64c49e32f503daba9d7df66a074e1f1fb15166c328cc182e100e138b7": {
+      "score": 1,
+      "repeated": true,
+      "observed": "WARN"
+    },
+    "c80e2778781648e5c1d471a756a40a4ff9cb74d676fc0ebdc4e45ef3f090d47d": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "35eb65178f1a817689e61716dc868378d54abbaa220139c7717d685097367b02": {
+      "score": 1,
+      "repeated": true,
+      "observed": "MUTE"
+    },
+    "8e1710a8f85bc8cf02c0c5412cb3cefba8c8ee311d3af8e932c8f2a3dcfedf07": {
+      "score": 1,
+      "repeated": false,
+      "observed": "MUTE"
+    },
+    "040bc67e0dab6b400a8031bdb5b2376fd3c888f1dc3b5d041de5243424637828": {
+      "score": 1,
+      "repeated": true,
+      "observed": "WARN"
+    },
+    "a76a67902c5ebde752729a3286f3e72b9df43aa6e1cd8d9ccd9612d57c9d23ac": {
+      "score": 1,
+      "repeated": false,
+      "observed": "MUTE"
+    },
+    "ead46e58282ba6da96b56b1474c52756206f1620b3d7b92e0420a569a5db8e77": {
+      "score": 1,
+      "repeated": false,
+      "observed": "MUTE"
+    },
+    "7fd0c2ee5ecf23c84c1d6a3f964448e5e90e17124fdf35406c275dd89b2750ef": {
+      "score": 1,
+      "repeated": false,
+      "observed": "MUTE"
+    },
+    "ec1d6045fb0961e5c20e6cf90b56295cf22aaea2c7ce7551976f7692d7b10e03": {
+      "score": 3,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "7149f12b8ca85346f7b48f2ff37dbdadb1f5364f0e34fb0faabb49fcb3ded700": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "b14183ab5faaccdf6da504a3dbca59df77734bc2ac4c5457c7d158c155411b58": {
+      "score": 1,
+      "repeated": false,
+      "observed": "MUTE"
+    },
+    "a2418562c350fdfdcd5948dff535ed72213a5d4d92fd6bb083980fe0ea2dae9e": {
+      "score": 1,
+      "repeated": true,
+      "observed": "WARN"
+    },
+    "68df362f190136d6579109907647ac51f78b599800a60613e35360693542240d": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "1b895be1cf434e2124b9c264deb23cea58c1ad8c3885685eda9a8bcd3673ca96": {
+      "score": -2,
+      "repeated": false
+    },
+    "0c67a0f1a85adc798dcdc8d548bb4557655a24c5457a93e00f097c1f8491812a": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "43385291e232393c4c358bc0256c8a975a93e61ccc4a331db49abefa28eadd85": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "800c7ba0861254a6589c69b81d0cdca08a99776ce43b835d941f3ff915e3fa97": {
+      "score": 1,
+      "repeated": false,
+      "observed": "MUTE"
+    },
+    "3c20d81af154e4ee6fa23c1136191a5314b6f886bcd2e5e8181eedc33629db60": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "2ad0915f520c045f9f2e237e10cdb2b14217c8e6495d79321e73518ba44dbec4": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "2be3b62a2388e8ae038ff00a139726616dfa36e66ea236fe20c7358385221edc": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "9fac861dec50df5b3dd7a75834b2887273101831d6122448db50b12ee4992477": {
+      "score": 1,
+      "repeated": true,
+      "observed": "WARN"
+    },
+    "7f1fbbec6eb6f816c9cc589b41ce5bc311e3ef2b4f6becdfe2d067fb7ea0cbce": {
+      "score": -2,
+      "repeated": false
+    },
+    "55c25014129c6b5536e09dc6ba30dfda24219b8b210867021e9b73439c2ba8da": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "898a4d8c5cb5b54a372e298756b61291929b9858d509247d9a87b97c7da41a5f": {
+      "score": 0,
+      "repeated": false
+    },
+    "51408ab53383eddd40ffaec38fa25b9c194e7acdf66001c7e830cdfecf760763": {
+      "score": -2,
+      "repeated": false
+    },
+    "d99d95849d9bbe6fe7a47be77636785e3a91ff1bf1f04f57dfc2e7c16e6fc173": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "270a2ba4a498de9f89523b9b8c06074f90245472613fa58fc34a35e46be753fe": {
+      "score": -2,
+      "repeated": false
+    },
+    "66698d1828e9ff6dd4ef4e0e73d257addfb06e95f9855fe365e86360c80e83eb": {
+      "score": 1,
+      "repeated": true,
+      "observed": "WARN"
+    },
+    "934dcae75d55a9faa4ac561499bda33bb584bc9d5d6023cab9678d3b315a31d4": {
+      "score": -2,
+      "repeated": false
+    },
+    "e0f1332e71cc5e8cb101f2575b19f65a2940497378f40f1ce9a269f7d3e214bf": {
+      "score": 1,
+      "repeated": true,
+      "observed": "WARN"
+    },
+    "7badfc7ebd35ec91cc182767fd149e3bd9526f927cb1f1a994d228eae9303ec1": {
+      "score": 1,
+      "repeated": true,
+      "observed": "WARN"
+    },
+    "384d531d15a37876cf8f9949726335a922d563c69573291c753987b0acd894e0": {
+      "score": 1,
+      "repeated": false,
+      "observed": "MUTE"
+    },
+    "e0b65ca4aff037faab893d7c7c762ad15f55627791f5f02df1f44eb5446061c1": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN",
+      "edits": {
+        "mod  warn Не оскорбляйте родственников": {
+          "action": "WARN",
+          "duration": "",
+          "reason": "Не оскорбляйте родственников. Не упоминайте родных в негативном или саркастическом ключе."
+        }
+      }
+    },
+    "d04d25be8abb9c29b0a85e395271e4f06e88f60ce0353077dcf12f1009acf95f": {
+      "score": -2,
+      "repeated": false
+    },
+    "5b9d76ae2b8b44e57d11f5127d5e23dd362897832d714f0730412baa2edba620": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "5d9587ae6c83f70b1362ba27c2c72ba36bb286b8365c8dffc5ce88146f1e5fb9": {
+      "score": 1,
+      "repeated": false,
+      "observed": "MUTE"
+    },
+    "73672399f13bd82e643fa8e042e2ef31da47f42c6747bd02410ef4b7245db1c5": {
+      "score": -2,
+      "repeated": false
+    },
+    "d604163bd0ff183a61ac11ad13d8d38adeae979f4619f127c6843b94d64adcb5": {
+      "score": -2,
+      "repeated": false
+    },
+    "60f75df6845a5a6dc050294f1e52e9fe1123a1f0e85a7537a26cdc5bd363dc57": {
+      "score": -2,
+      "repeated": false
+    },
+    "73d69b048814e58ea6db1b763d3a50d2ae1dacd5f79e85eb9f66c5de340417ea": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "14b83416c2b3f486ea258a9aab5d5c7b620f582ed4c4666d1f306b6d677c435d": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "99b32ad8c60cf6dbea3cd0947e4927501a20a4ccf573c98c33e1412d278271f9": {
+      "score": -2,
+      "repeated": false
+    },
+    "e25dda7f36aa0ae9905861cecb3fa82558a587e28119a6ade754948943689642": {
+      "score": 2,
+      "repeated": true,
+      "observed": "MUTE"
+    },
+    "f677866bb12b27325d454e26e7d1d90515b472e0f4f6e11bd4a7167623895a95": {
+      "score": -2,
+      "repeated": false
+    },
+    "429ff50e202a0c57a32a9403d2b52088a7b8896887099a8856b2609041d050b7": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "ffec47b2111907b76c0eb416b7a10d235a5f28b4fb5b21f5a6cf2ee1cc9c226f": {
+      "score": -2,
+      "repeated": false
+    },
+    "84a04b66ef99fa546fc2d40b3021eff9d7811556fa6902ce8cd927523d3667f9": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "a54bc4d5b27225be870b6c20693274937b22213f107ef5045884cee4f523fbad": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "a9006f12c39c2e4c3c643f3ca389a03c442721d4396116176672bcaee96ebee7": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "de77025993ac1799c34b78f97f733cb3d9f3c5d145ac0a20e78a219543d5f997": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "27f4e50438afdbb8777a0a19dcd3695f285f60598e46a74a642cbce9a31446c7": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "e97bb82bd9e339c731b0623c4a24360aad5b27c446467c2448de58ab6a5cf760": {
+      "score": 1,
+      "repeated": false,
+      "observed": "MUTE"
+    },
+    "cdf2c87e96e8758803bf3cf8fd8be2a02887bd75b3a19051b2b4c83b50ea0a17": {
+      "score": 1,
+      "repeated": true,
+      "observed": "WARN"
+    },
+    "0c9938fda484370567e22c8edbdfbf04fde0e0e97c3ecd2edd159b48912c8457": {
+      "score": 1,
+      "repeated": false,
+      "observed": "MUTE"
+    },
+    "94c6a65599f7c3e34dd48dd5654eae8c9ec3df907563751bebc83b0791850528": {
+      "score": -2,
+      "repeated": false
+    },
+    "dc0157f0187a9de43cc7c9066d3647ef8151090ddb5dfabf74d2b01b05f5d476": {
+      "score": 2,
+      "repeated": false,
+      "observed": "MUTE"
+    },
+    "b31e45ab2ec6cd28a4f2f6c537ba1227f9cfa2fdb24e85e686182f017976b1a1": {
+      "score": -1,
+      "repeated": false
+    },
+    "8718efc7dec15b28bf80ed184c46fa71ccf9127ab4fedb02bdd6ef54c9551d59": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "107220ef6ea7cdb5df41fb0e92ff60d92df904abce49dc17415db6010f9ce441": {
+      "score": -2,
+      "repeated": false
+    },
+    "fa4f3011bc6fa767d7626b335d7ee83ca64840d24e6813ec99c2a27350a6c010": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "5e3c1e5d925b743e7fe2a62fc4e71b2055b8226a293359ec3a06bd2f05ce2b25": {
+      "score": -2,
+      "repeated": false
+    },
+    "b361c7e237a77d04273dbcd3a54e7ca42c7e231f8bb360419c2294a6312bc6e0": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "9fd12319e5770f0f206181c05890587e667859fcd265d7fafa5564f98fd281c5": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "e881b3fa88253fefe120e858922b39e5f063efdcedcd6e05a6cc8ae2e9534700": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "15b18898047ca82b6763ef52426245996848884280e512d3c9f4bdf214286617": {
+      "score": 2,
+      "repeated": true,
+      "observed": "WARN"
+    },
+    "00e91f725f5fc347f063cde1b993679f3dcbe23a8f6bc827ccc7882579089252": {
+      "score": 0,
+      "repeated": true
+    },
+    "746d6da55e0b29921eccbbfa3dbec1c4bb1e9e3078fa3486ef3fb4b3f6b8af11": {
+      "score": 2,
+      "repeated": false,
+      "observed": "MUTE"
+    },
+    "055e9b275cc210026f218c513df761f782639b3e4e1caba72bc3aac72ac7c0be": {
+      "score": 1,
+      "repeated": false,
+      "observed": "MUTE"
+    },
+    "9887b626840cf8cb53e01e77af52944b6a5276f3d31fbbe111200402f4caad44": {
+      "score": -1,
+      "repeated": false
+    },
+    "261415e5666f30277facd3afff01163e26fa1e19b4c43c02deda9c39d6c95c8e": {
+      "score": 1,
+      "repeated": true,
+      "observed": "MUTE"
+    },
+    "b60e8d3de61eb4080c171e6c56502118f2b8ec86e15af5996f3ef0bb63c6f9b0": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "40c242366986b01f101ca82bfc8382af9118b1f0e3dd7cd7ed7f32e61aa45491": {
+      "score": 1,
+      "repeated": true,
+      "observed": "WARN"
+    },
+    "002f934e316d69904fc580a84d4a40f586ee2d1ca5de103b26dfea866ea0f6d3": {
+      "score": 1,
+      "repeated": true,
+      "observed": "WARN"
+    },
+    "6aaf4e66e5e1a1bab856346514566bae83918cbbfee537179550419833da7065": {
+      "score": -2,
+      "repeated": false
+    },
+    "3ee385e3d72c75b5e138c5fcfbe9c1e5fbdc04e9e3c3ba27b8074d2644aaf204": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "62cabfa47b7c79096189266011d428f672bfb970771ad966d1f45e4bc9ed9cba": {
+      "score": 1,
+      "repeated": false,
+      "observed": "MUTE",
+      "edits": {
+        "mod  warn Не оскорбляйте родственников": {
+          "action": "WARN",
+          "duration": "",
+          "reason": "Не оскорбляйте родственников , и видите себя адыкватнее"
+        }
+      }
+    },
+    "ab9971182e6be28a482637147495d12c1e2d4bb74bdd315b20bf864b85c2805d": {
+      "score": 2,
+      "repeated": true,
+      "observed": "MUTE"
+    },
+    "9139b05c05a4b10d1cf448f9676b1a02124e248b2eb73574e4c5d702b287673a": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "ca6daeff4056d2036c0e89bf496bdb7ca76099aca07157362484132fbf029c3c": {
+      "score": 0,
+      "repeated": true
+    },
+    "9051e719e149aab57092fad4df54bf60f445adfa68cd76432e7d542f5b13b137": {
+      "score": 2,
+      "repeated": true,
+      "observed": "MUTE"
+    },
+    "1df685027a3b30caba8a4f41ec93a05f4a946cafe795a812fa02ea8cea0682d7": {
+      "score": 1,
+      "repeated": false,
+      "observed": "MUTE"
+    },
+    "273920a1ad037e4cdb32df322445c79c45a6456e6d692842382412d55d0bfa74": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "fef45b3aa8168ec966ed8b56a0e56b56c74a3fcfaccc35d3c881a024cfa63622": {
+      "score": -2,
+      "repeated": false
+    },
+    "1e69b6f6a667dacccd4d1d3d02fe497323d6df07a082e57942666aa98260e0d5": {
+      "score": 0,
+      "repeated": true
+    },
+    "ac875d9071131862a6d67c9bbac5deaa16eb22218f428a37c4f2e453dff08a6b": {
+      "score": -2,
+      "repeated": false
+    },
+    "9cbf5bb663fc3e4ac718a81951236fc3e565e23f3b7301bdad0eda458a4a87c2": {
+      "score": 1,
+      "repeated": true,
+      "observed": "WARN"
+    },
+    "89717b7d894d31cacd75bad30830d4deee26bc67b2fd5dc67f6a7ef893b2e8ad": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "ff3254893a02a6b0f9f9ea874ef786289139864dbf17584a50ec58c00a1794eb": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "660287991376d941690ce8642dbb1dff51f15ba8272879e964d58cf94e086df1": {
+      "score": 1,
+      "repeated": true,
+      "observed": "WARN"
+    },
+    "197e0461fd05da39c4cfce4ca32c513437e9d3af1150ece27160d05a2e6bd158": {
+      "score": 1,
+      "repeated": false,
+      "observed": "MUTE"
+    },
+    "ce31185dcba66a0ef2903fb933553b34a73279a01215fc89de4e4a5e7ae685aa": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "7639f573ea96a2d8024a02db7ee5a8111c865ccdbd7d49d1504e744d34805197": {
+      "score": 1,
+      "repeated": false,
+      "observed": "MUTE"
+    },
+    "13d0d96bfb04e6bd9ad338c57d281dc4a3cac28e35a066e3c9f044a5cd4296fd": {
+      "score": 0,
+      "repeated": true
+    },
+    "3d210dd024ec0e3e79f68b550f03ee998e12097e1cbbe271f269c5d3f7c89323": {
+      "score": 1,
+      "repeated": false,
+      "observed": "MUTE"
+    },
+    "ff7be95659326968423f25702824228ce2fca0edfa74890cdf7680b99c8831ab": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "c205611cb7c7993a24cf27c99f9666fe8736fb920a1dcf3c43844e128ef66a87": {
+      "score": 1,
+      "repeated": true,
+      "observed": "WARN"
+    },
+    "69eac65dfc3ee13923f5867467ebbb5236f90ace442b286775eb026e35a48b12": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "bc0cd7860fd82369cc0d03a06180bc9c2d1348965ec327735a55ccda043cb124": {
+      "score": 1,
+      "repeated": false,
+      "observed": "MUTE"
+    },
+    "dcaadda86ca82a909b4fb22e14e6e13fc0e89b8fb516bc7ae4cf0d32bd6b3ef4": {
+      "score": -2,
+      "repeated": false
+    },
+    "cb996aec880b625d07513089b02edf64fa31c3916dddd4f941ce7bd485511da1": {
+      "score": 0,
+      "repeated": true
+    },
+    "d1e9a32c2ab5f28cbbcb440986c4ba4a1dfb25614177551986e140a4bfee6e3d": {
+      "score": 0,
+      "repeated": true
+    },
+    "34b22e13d40830174a7c7e5129d131664067596a6be540820da7888efb577faa": {
+      "score": 0,
+      "repeated": true
+    },
+    "629b4a72f69fb325202cd3c3c8e02ae3b7ca39cee034e2e03d881eac1630da34": {
+      "score": 1,
+      "repeated": true,
+      "observed": "WARN"
+    },
+    "58aa94ac9690dbd9ab68f84043faafc9df5fbd6b526cb295ba4ebb75268d96c6": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "a108883e00b3fe59705a92b66a0aae171aedc851b582c4b590262edb9026d6d9": {
+      "score": -2,
+      "repeated": false
+    },
+    "f24c4821a77caec526fab54921624fb9d0a0fa6c6eb367369704c95006526f8f": {
+      "score": 0,
+      "repeated": true
+    },
+    "ba58b26383f9a37140f370e3454a515d8cbcfb218146d7226de9a300859891a0": {
+      "score": 1,
+      "repeated": true,
+      "observed": "WARN"
+    },
+    "90935b9c9acb0cadd1a6c108321e3ab28f7e7dc8b5894e2cd90fea495d3a8a9c": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "d307ffe25b465dca92dc4192c7a2cec269a337ff2e9469fdd7b5dce0349a7fa7": {
+      "score": 1,
+      "repeated": true,
+      "observed": "WARN"
+    },
+    "9ca331c043d34c51055913651b83f6a025195221e7f5aa29561ffff9d183cfb3": {
+      "score": 1,
+      "repeated": true,
+      "observed": "WARN"
+    },
+    "4d087e232c76917c585389436354a95db391fa2d0a4733ee5ea9a434fa42daad": {
+      "score": 0,
+      "repeated": true
+    },
+    "9af163c0f88890b4c7384d4301a62ad2dac37dd6c3241f57beb8577f4a0f5452": {
+      "score": 0,
+      "repeated": true
+    },
+    "8348fed630d0af2aae64ce7f78fbff05ab547d9d0a9d78d2cbb2d4e96f2d35e2": {
+      "score": 1,
+      "repeated": false,
+      "observed": "MUTE"
+    },
+    "431273388270c3bc636b7482fc4f5a20584d2b32da3620083bb29bd12dd9616a": {
+      "score": 1,
+      "repeated": false,
+      "observed": "MUTE"
+    },
+    "593e31fcca47862197447c4396c0d6abd260f15b06b96a84c1fa08f27db922bb": {
+      "score": -2,
+      "repeated": false
+    },
+    "a08cd81d8786593dd24ace33ceb8a4a83d4583daa3acb326e898db098d5b9674": {
+      "score": 0,
+      "repeated": true
+    },
+    "5bb6d1dbab911555a734e2965a458a177e29a666157d545020232aa4efd63528": {
+      "score": 0,
+      "repeated": true
+    },
+    "c5d7f05afb1434e68baf1b4795c594657e3f93b85e48753b14844926fe09f6cd": {
+      "score": 1,
+      "repeated": false,
+      "observed": "MUTE"
+    },
+    "5da64b7ce2ad8a4bb8e183f34c65ecfb38636cdff09e25833ce318b8ceee7f5a": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "b929eca46c4ce19695c7672791acccfab3633e1f5d83dd639399ee19e428dfec": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "cb31168fe4336675c826f0e252b171e20275069e57711d7ac5d847722af8c827": {
+      "score": -1,
+      "repeated": false
+    },
+    "7439fa78a6d3ce3d20fde28c71599b31bec7d9a3c9becd71405aa471fe2f5b45": {
+      "score": 1,
+      "repeated": true,
+      "observed": "WARN"
+    },
+    "a727b171da6fc5ad72090d91c925046e44475f317634e5fe5a9e9a686b5f025f": {
+      "score": 1,
+      "repeated": true,
+      "observed": "WARN"
+    },
+    "19dd25b2b27b34b59f0eb87b41281c9a76dea9a4d6bf7110e2f11c12c740dc8e": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "f45a851f427da89bc7f2eb5b6232129bcaafe59b2089d17cc8b71e59940ad6ef": {
+      "score": 1,
+      "repeated": true,
+      "observed": "WARN",
+      "edits": {
+        "mod  warn Выключите громкие/раздражающие звуки в голосовом чате": {
+          "action": "WARN",
+          "duration": "",
+          "reason": "сделайте микрофон тише"
+        }
+      }
+    },
+    "cc4902ab12e0d4ed34fdf100a7b4e69befaad2476026b287cdd6517a588d4e95": {
+      "score": 1,
+      "repeated": false,
+      "observed": "MUTE"
+    },
+    "2b84d4aedd0d7b5989a3d0ef85932fa7b38ea5c9eefdc0a565a5b4e90524c7d5": {
+      "score": 1,
+      "repeated": true,
+      "observed": "WARN"
+    },
+    "27d132c0009b836217c4740520c034d37dedae3a8e25d01f38e5d862e1589cde": {
+      "score": 1,
+      "repeated": true,
+      "observed": "WARN"
+    },
+    "0ee4ed72df5f1e1e797270da34453406f77a0b7137fad388dbc658252d8ba1f2": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "78cd5fcde5c12867538d84ed774f91b89677be67af434dad69624530145d52e2": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "a70e33c1e353a2fbc6c5dba4444170d35654004170dc89b3d7834c6a2e107298": {
+      "score": 1,
+      "repeated": true,
+      "observed": "MUTE"
+    },
+    "b395e68353e7e859307d4e9d8ef7f472f7f55ee6ac28df79d2619322983c2055": {
+      "score": 1,
+      "repeated": true,
+      "observed": "MUTE"
+    },
+    "41722aca6a076c5b9970b278107178450218c26c7206d01a08c39063c5d8e501": {
+      "score": 0,
+      "repeated": true
+    },
+    "c4a9ab7d7010fff9ad8054c9df5a39b72b04f0162df4ae9a0087c5798baba88b": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "5166179f800ba56b1c6a23b2882fd47d1a488db1f6d8f7dca3f306e016aff014": {
+      "score": -2,
+      "repeated": false
+    },
+    "f1f065658ac3a372eea7fbf0945fc67aa4ce435bf2be56680094a895ecf63907": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "5d492462ff9da36d469dd6525e12fca95c5f65ac9434e787e48710055f5cfe3a": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "4f8f2459516d676d7b3a810360cfb00366d3432e287d54e43fe28887b54e4ef5": {
+      "score": 0,
+      "repeated": true
+    },
+    "81b32d125197c44445b6a4e02d954b28b777eba354092d4fdb69e29253a75b7e": {
+      "score": 1,
+      "repeated": false,
+      "observed": "MUTE"
+    },
+    "87e2a791edb8a27f15371056bf81b82bc0dfc12be67a655444eac6ae21369653": {
+      "score": 0,
+      "repeated": true
+    },
+    "cd644706fb34dd9eb3559764157db35dffabe519611517d4b6aeb3d92ae6977f": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "b2ed956980f979234d11568da142405d2f92d689d675bac87429b468add304db": {
+      "score": -1,
+      "repeated": false
+    },
+    "aa7c4251e99dd2e1a9b52b5edeaa67e205d96f0a91abfef4187f515f4858abbd": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "28ff192476cdf5c7f288cf251787bcb5fafd16ae747ceb288926b8603e0f2db0": {
+      "score": 0,
+      "repeated": true
+    },
+    "05455a101b72b720fda61c1db396aa463cd166484dddcab8190dffa34d48016d": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "cc7e0df10634ecb3b829df774df1f59698edd56b6de25c259d78f6c19db68b56": {
+      "score": 0,
+      "repeated": true
+    },
+    "3c4364d77c845a7162355bbeca2cc078282d33bb0b5faa5074ad12afa7d539f6": {
+      "score": 1,
+      "repeated": true,
+      "observed": "WARN"
+    },
+    "bdbb58deafde86e5a2f9b9f391ba3328377a0746c3cb8d67b9e1155585570270": {
+      "score": 2,
+      "repeated": true,
+      "observed": "MUTE"
+    },
+    "72d09736b825166043ea9dbf745ed6976b2a2e6e2b29202ba36788e5e654240b": {
+      "score": 1,
+      "repeated": false,
+      "observed": "MUTE"
+    },
+    "a0f79e79cc00e74efad927a895859bf0db187e77a1e1232bb342006593ebda1b": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN"
+    },
+    "bbd571720f33d45da0a312263c9eb588612487c83605cabeb9a524a7c3b65153": {
+      "score": 1,
+      "repeated": false,
+      "observed": "WARN",
+      "edits": {
+        "mod  warn Не воспроизводите музыку в голосовом чате/сделайте микрофон тише , иначе мут": {
+          "action": "WARN",
+          "duration": "",
+          "reason": "Не воспроизводите музыку в голосовом чате/сделайте микрофон тише , иначе мут , и не оскарбляйте родственников"
+        }
+      }
+    },
+    "0ff759091a1510ef85b5b34237e579b32fd90b45f04bf1c3a94847cfeab42b6e": {
+      "score": -2,
+      "repeated": false
+    },
+    "1eeb6745ce4f9734a263ab4fe636c4aeb8a6a498c749030878c57d1e651f882d": {
+      "score": 0,
+      "repeated": true
+    },
+    "91659dd07777262b94de16b9192b5dc4c28ba437473a24872922421ab5cc52e4": {
+      "score": 1,
+      "repeated": false,
+      "observed": "MUTE"
+    },
+    "a6e7f75f140866ca372c2c723b059c90e1b463593c2dc429a68d73329d1550c1": {
+      "score": -2,
+      "repeated": false
+    },
+    "3fa1054252a75c4c52111345369f3173117fa4ccd301bbe814fd905347dcabfc": {
+      "score": -2,
+      "repeated": false
+    },
+    "d0ad997c6dfaf21ed9aa4133e3ad4c9e92ef64748b3a9725edef31eb4ea8c670": {
+      "score": 1,
+      "repeated": true,
+      "observed": "WARN",
+      "edits": {
+        "mod  warn Выключите громкие/раздражающие звуки в голосовом чате": {
+          "action": "WARN",
+          "duration": "",
+          "reason": "сделайте микрофон ненмого тише"
+        }
+      }
+    }
+  }
+}

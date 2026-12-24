@@ -1,0 +1,6 @@
+* text=auto eol=lf
+gradlew.bat text eol=crlf
+minecraft-ten-copyright.txt text eol=crlf
+*.jar binary
+*.png binary
+*.ttf binary
