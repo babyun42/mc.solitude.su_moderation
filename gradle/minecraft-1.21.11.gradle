@@ -1,0 +1,58 @@
+// Generate the 1.21.11 sources from the shared code, keeping 26.3 intact.
+def prepare = tasks.register('prepareLegacySources', Sync) {
+    from('src/main/java') {
+        exclude '**/SurfacePlatform.java', '**/ChatComponentMixin.java', '**/ChatListenerMixin.java', '**/GlassWidgetMixin.java'
+    }
+    inputs.file('gradle/minecraft-1.21.11.gradle')
+    into layout.buildDirectory.dir('generated/mc12111')
+    filteringCharset = 'UTF-8'
+    filter { String line ->
+        line.replace('GuiGraphicsExtractorMixin', 'GuiGraphicsMixin')
+            .replace('GuiGraphicsExtractor', 'GuiGraphics')
+            .replace('.gui.screen()', '.screen').replace('.gui.setScreen(', '.setScreen(')
+            .replace('.gui.hud.isHidden()', '.options.hideGui')
+            .replace('.gui.hud', '.gui')
+            .replace('PlayerFaceExtractor.extractRenderState', 'PlayerFaceRenderer.draw')
+            .replace('PlayerFaceExtractor', 'PlayerFaceRenderer')
+            .replace('extractContents', 'renderContents').replace('extractDeferredSubtitles', 'renderDeferredSubtitles')
+            .replace('extractWidgetRenderState', 'renderWidget').replace('extractRenderState', 'render')
+            .replace('extractBackground', 'renderBackground').replace('extractPanorama', 'renderPanorama')
+            .replace('extractTooltipBackground', 'renderTooltipBackground')
+            .replace('.centeredText(', '.drawCenteredString(').replace('.text(font,', '.drawString(font,')
+            .replace('.text(client.font,', '.drawString(client.font,')
+            .replace('.outline(', '.renderOutline(').replace('"innerFill"', '"submitColoredRectangle"')
+            .replace('"text(Lnet/minecraft/client/gui/Font;', '"drawString(Lnet/minecraft/client/gui/Font;')
+            .replace('com.mojang.renderpearl.api.', 'com.mojang.blaze3d.')
+            .replace('com/mojang/renderpearl/api/', 'com/mojang/blaze3d/')
+            .replace('renderer.state.gui.GuiElementRenderState', 'gui.render.state.GuiElementRenderState')
+            .replace('.addGuiElement(', '.submitGuiElement(').replace('.gameRenderer.mainRenderTarget()', '.getMainRenderTarget()')
+            .replace('image.isClosed() || ', '').replace('return image.getPixels();', 'try { return image.getPixels(); } catch (IllegalStateException closed) { return null; }')
+            .replace('@Shadow private ChatComponent.DisplayMode displayMode;', '')
+            .replace('getGuiTicks(), displayMode)', 'getGuiTicks(), true)')
+            .replace('addClientSystemMessage(', 'addMessage(')
+            .replace('ClientCommands', 'ClientCommandManager').replace('client.keymapping.v1', 'client.keybinding.v1')
+            .replace('KeyMappingHelper', 'KeyBindingHelper').replace('registerKeyMapping(', 'registerKeyBinding(')
+            .replace('InputConstants.Type.KEYBOARD', 'InputConstants.Type.KEYSYM')
+            .replace('ContainerInput', 'ClickType').replace('Items.STAINED_GLASS_PANE.red()', 'Items.RED_STAINED_GLASS_PANE')
+            .replace('import net.minecraft.world.scores.TeamColor;', '')
+            .replace('team.getColor().map(TeamColor::displaySlot)', 'java.util.Optional.ofNullable(DisplaySlot.teamColorToSlot(team.getColor()))')
+    }
+    rename 'GuiGraphicsExtractorMixin.java', 'GuiGraphicsMixin.java'
+}
+sourceSets.main.java.setSrcDirs([prepare, 'src/1.21.11/java'])
+processResources {
+    inputs.file('gradle/minecraft-1.21.11.gradle')
+    filesMatching('solitude_moderation.mixins.json') {
+        filter { it.replace('GuiGraphicsExtractorMixin','GuiGraphicsMixin').replace('"ChatComponentMixin", ', '') }
+    }
+    filesMatching('**/glass.vsh') {
+        filter { it.replace('in vec2 UV3;', 'in vec3 Normal;')
+                .replace('int material = int(UV3.x);', 'float offset = (mod(Position.z, 16384.0) - 8192.0) / 8.0;')
+                .replace('int(UV3.y)', 'int(LineWidth)').replace('Position.z, float', 'floor(Position.z / 16384.0) / 16.0, float')
+                .replace('vec2(LineWidth, 0.0) : vec2(0.0, LineWidth)', 'vec2(offset, 0.0) : vec2(0.0, offset)')
+                .replace('material & 255, (material >> 8) & 255, (material >> 16) & 255, 0', 'round(Normal * 127.0), 0.0') }
+    }
+    filesMatching('**/material.vsh') {
+        filter { it.replace('in vec2 UV3;', 'in ivec2 UV1;').replace('UV3.x', 'float(UV1.x) / 256.0').replace('UV3.y', 'float(UV1.y) / 4096.0') }
+    }
+}

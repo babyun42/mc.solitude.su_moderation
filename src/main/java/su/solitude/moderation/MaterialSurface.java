@@ -1,10 +1,7 @@
 package su.solitude.moderation;
 
-import com.mojang.blaze3d.systems.RenderSystem;
 import com.mojang.blaze3d.vertex.VertexConsumer;
-import com.mojang.renderpearl.api.GpuFormat;
 import com.mojang.renderpearl.api.pipeline.RenderPipeline;
-import com.mojang.renderpearl.api.vertex.VertexFormat;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.navigation.ScreenRectangle;
 import net.minecraft.client.gui.render.TextureSetup;
@@ -15,15 +12,9 @@ import net.minecraft.resources.Identifier;
 /** Flat fills and rotating shapes share one untextured quad pipeline. */
 final class MaterialSurface implements GuiElementRenderState {
     private static final Identifier SHADER = Identifier.fromNamespaceAndPath("solitude_moderation", "core/material");
-    private static final RenderPipeline PIPELINE = RenderPipeline.builder(RenderPipelines.GUI_SNIPPET)
-            .withLocation(Identifier.fromNamespaceAndPath("solitude_moderation", "pipeline/material"))
-            .withVertexShader(SHADER).withFragmentShader(SHADER)
-            .withVertexBinding(0, VertexFormat.builder(0)
-                    .addAttribute("Position", GpuFormat.RGB32_FLOAT).addAttribute("Color", GpuFormat.RGBA8_UNORM)
-                    .addAttribute("UV0", GpuFormat.RG32_FLOAT).addAttribute("UV3", GpuFormat.RG32_FLOAT).build())
-            .build();
+    private static final RenderPipeline PIPELINE = SurfacePlatform.pipeline(SHADER, false);
     private static volatile boolean unavailable;
-    static void register() { RenderPipelines.registerOptional(PIPELINE); }
+    static void register() { SurfacePlatform.register(PIPELINE); }
     static boolean available() { return !unavailable; }
 
     private final ScreenRectangle clip, bounds;
@@ -62,7 +53,7 @@ final class MaterialSurface implements GuiElementRenderState {
     }
 
     @Override public RenderPipeline pipeline() {
-        if (!unavailable && RenderSystem.getCompiledPipelineNullable(PIPELINE) == null) {
+        if (!unavailable && !SurfacePlatform.valid(PIPELINE)) {
             unavailable = true;
             SolitudeModeration.LOGGER.warn("Material renderer unavailable, using classic controls");
         }
@@ -83,6 +74,6 @@ final class MaterialSurface implements GuiElementRenderState {
             return;
         }
         float u = sx*(w+1), v = sy*(h+1);
-        out.addVertex(x+u,y+v,topRadius).setColor(color).setUv(u,v).setUv3(parameter,angle);
+        SurfacePlatform.material(out.addVertex(x+u,y+v,topRadius).setColor(color).setUv(u,v),parameter,angle);
     }
 }

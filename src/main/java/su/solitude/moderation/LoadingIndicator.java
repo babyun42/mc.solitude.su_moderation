@@ -16,6 +16,10 @@ interface LoadingIndicator {
             else {
                 badge(g,cx,cy);
                 indicator(g,cx,cy,13,1);
+                if (VoiceModels.downloading()) {
+                    var font = net.minecraft.client.Minecraft.getInstance().font;
+                    g.centeredText(font, VoiceModels.progress() + "%", cx, cy + 11, 0xFFFFFFFF);
+                }
                 return;
             }
         }

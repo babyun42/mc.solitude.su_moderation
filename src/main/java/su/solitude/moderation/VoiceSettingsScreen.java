@@ -66,8 +66,14 @@ final class VoiceSettingsScreen extends ModerationSettingsScreen {
         graphics.text(font, VOLUME, left, 57, faded(0xD0D0D0));
         graphics.text(font, DURATION, width / 2 + 4, 57, faded(0xD0D0D0));
         graphics.text(font, HOLD, width / 2 + 4, 91, faded(0xD0D0D0));
-        if (GlassUi.loader(graphics)!=null && draft.voiceEnabled && SolitudeModeration.loadingVoice() && height>=220)
-            status(graphics,"Загрузка голосовых моделей",167,0xD0D0D0,true);
+        if (draft.voiceEnabled && height >= 220) {
+            if (theme().loadingIndicatorEnabled() && SolitudeModeration.loadingVoice()) {
+                String state = VoiceModels.downloading() ? "Загрузка моделей речи: " + VoiceModels.progress() + "%" : "Запуск распознавания речи";
+                status(graphics, state, 167, 0xD0D0D0, true);
+            } else if (VoiceModels.failed()) {
+                status(graphics, "Ошибка загрузки модели · повтор через 2 мин", 167, 0xFF9977, false);
+            }
+        }
         if (SimpleVoiceReception.receiveOnly() && draft.voiceEnabled && height >= 235) {
             graphics.centeredText(font, "Simple Voice Chat: только приём", width / 2, 182, faded(0x75D9FF));
         }

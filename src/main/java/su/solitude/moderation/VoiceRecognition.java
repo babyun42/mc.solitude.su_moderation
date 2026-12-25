@@ -3,24 +3,18 @@ package su.solitude.moderation;
 import com.google.gson.JsonParser;
 import com.sun.jna.Function;
 import com.sun.jna.Native;
-import net.fabricmc.loader.api.FabricLoader;
 import org.vosk.LibVosk;
 import org.vosk.LogLevel;
 import org.vosk.Model;
 import org.vosk.Recognizer;
 
 import java.io.IOException;
-import java.io.InputStream;
 import java.nio.charset.StandardCharsets;
-import java.nio.file.Files;
-import java.nio.file.Path;
-import java.nio.file.StandardCopyOption;
 import java.util.ArrayList;
 import java.util.List;
-import java.util.zip.ZipInputStream;
 
 final class VoiceRecognition implements AutoCloseable {
-    private final String modelName;
+    private final VoiceModels language;
     private static final int RATE = 16000;
     private Model model;
     private Function result;
@@ -28,60 +22,35 @@ final class VoiceRecognition implements AutoCloseable {
     private Function finalResult;
     private boolean unavailable;
 
-    VoiceRecognition(String modelName) {
-        this.modelName = modelName;
+    VoiceRecognition(VoiceModels language) {
+        this.language = language;
     }
 
     void prepare() {
-        if (unavailable || model != null) return;
+        if (unavailable || model != null || language.directory() == null) return;
         try {
             LibVosk.setLogLevel(LogLevel.WARNINGS);
             var library = Native.getNativeLibrary(LibVosk.class);
             result = library.getFunction("vosk_recognizer_result");
             partialResult = library.getFunction("vosk_recognizer_partial_result");
             finalResult = library.getFunction("vosk_recognizer_final_result");
-            model = new Model(modelDirectory(modelName).toAbsolutePath().toString());
-            SolitudeModeration.LOGGER.info("Local voice recognizer ready: {}", modelName);
+            model = new Model(language.directory().toString());
+            SolitudeModeration.LOGGER.info("Local voice recognizer ready: {}", language.folder);
         } catch (IOException | RuntimeException | LinkageError e) {
             unavailable = true;
-            SolitudeModeration.LOGGER.warn("Voice model unavailable: {}", modelName, e);
+            SolitudeModeration.LOGGER.warn("Voice model unavailable: {}", language.folder, e);
         }
     }
 
     Stream openStream() {
-        prepare();
-        if (unavailable) return null;
+        if (unavailable || model == null) return null;
         try {
             return new Stream(new Recognizer(model, RATE), result, finalResult, partialResult);
         } catch (IOException | RuntimeException e) {
             unavailable = true;
-            SolitudeModeration.LOGGER.warn("Could not start speech recognition: {}", modelName, e);
+            SolitudeModeration.LOGGER.warn("Could not start speech recognition: {}", language.folder, e);
             return null;
         }
-    }
-
-    private static synchronized Path modelDirectory(String modelName) throws IOException {
-        Path root = FabricLoader.getInstance().getGameDir().resolve(".solitude-moderation").toAbsolutePath().normalize();
-        Path directory = root.resolve(modelName);
-        Path ready = directory.resolve(".extracted");
-        if (Files.isRegularFile(ready)) return directory;
-        try (InputStream input = VoiceRecognition.class.getResourceAsStream("/assets/solitude_moderation/voice/" + modelName + ".zip")) {
-            if (input == null) throw new IOException("Missing bundled language model: " + modelName);
-            try (ZipInputStream zip = new ZipInputStream(input)) {
-                for (var entry = zip.getNextEntry(); entry != null; entry = zip.getNextEntry()) {
-                    Path path = root.resolve(entry.getName()).normalize();
-                    if (!path.startsWith(directory)) throw new IOException("Invalid language model archive");
-                    if (entry.isDirectory()) {
-                        Files.createDirectories(path);
-                    } else {
-                        Files.createDirectories(path.getParent());
-                        Files.copy(zip, path, StandardCopyOption.REPLACE_EXISTING);
-                    }
-                }
-            }
-        }
-        Files.writeString(ready, modelName);
-        return directory;
     }
 
     @Override

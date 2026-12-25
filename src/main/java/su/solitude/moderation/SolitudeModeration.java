@@ -104,6 +104,7 @@ public final class SolitudeModeration implements ClientModInitializer {
                 "key.solitude_moderation.toggle", InputConstants.Type.KEYBOARD, InputConstants.KEY_U, category));
 
         ClientLifecycleEvents.CLIENT_STARTED.register(client -> {
+            VOICE.prepareModels(config);
             if (enabled()) SolitudeServer.pin(client);
             if (FabricLoader.getInstance().isModLoaded("plasmovoice")) {
                 try {
@@ -159,6 +160,7 @@ public final class SolitudeModeration implements ClientModInitializer {
                 client.gui.setScreen(settingsScreen(null));
             }
             if (!enabled()) return;
+            if (VoiceModels.failed()) VOICE.prepareModels(config);
             updateGame(client);
             SKINS.tick(client, config);
             if (game.isEmpty()) return;
@@ -230,6 +232,7 @@ public final class SolitudeModeration implements ClientModInitializer {
             return;
         }
         if (!enabled()) deactivate();
+        else VOICE.prepareModels(config);
         client.gui.hud.getChat().addClientSystemMessage(Component.literal("[Solitude] Мод " + (enabled() ? "включён" : "выключен"))
                 .withStyle(enabled() ? ChatFormatting.GREEN : ChatFormatting.GOLD));
     }
@@ -309,6 +312,7 @@ public final class SolitudeModeration implements ClientModInitializer {
             AFK.reset();
         }
         apply(settings);
+        VOICE.prepareModels(settings);
     }
 
     private static void apply(ModerationConfig settings) {

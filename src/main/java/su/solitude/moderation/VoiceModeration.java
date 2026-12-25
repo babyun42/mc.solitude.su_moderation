@@ -28,8 +28,9 @@ final class VoiceModeration {
     private static final long QUIET_TOLERANCE = TimeUnit.MILLISECONDS.toNanos(50);
     private static final int MAX_SPEAKERS = 8;
 
-    private final SpeechWorker russian = new SpeechWorker("vosk-model-small-ru-0.22", true);
-    private final SpeechWorker english = new SpeechWorker("vosk-model-small-en-us-0.15", false);
+    private final SpeechWorker russian = new SpeechWorker(VoiceModels.RU, true);
+    private final SpeechWorker english = new SpeechWorker(VoiceModels.EN, false);
+    private final java.nio.file.Path models = FabricLoader.getInstance().getGameDir().resolve(".solitude-moderation");
     private final boolean voiceModPresent = FabricLoader.getInstance().isModLoaded("voicechat")
             || FabricLoader.getInstance().isModLoaded("plasmovoice");
     private volatile Session active;
@@ -40,6 +41,12 @@ final class VoiceModeration {
     private final HudRows<HudEntry> hudRows = new HudRows<>(HudEntry::player);
     private long nextNamesRefresh;
     private long lastSignal;
+
+    void prepareModels(ModerationConfig config) {
+        if (!voiceModPresent || !config.enabled || !config.voiceEnabled) return;
+        VoiceModels.RU.request(models);
+        VoiceModels.EN.request(models);
+    }
 
     void tick(Minecraft client, ModerationConfig config, ChatRules rules, ModerationProposals proposals) {
         boolean onServer = voiceModPresent && client.level != null && SolitudeServer.isCurrent(client);
@@ -176,6 +183,8 @@ final class VoiceModeration {
     }
 
     private synchronized void startWorker() {
+        VoiceModels.RU.request(models);
+        VoiceModels.EN.request(models);
         russian.start();
         english.start();
     }
@@ -202,22 +211,22 @@ final class VoiceModeration {
 
     boolean loading() {
         Session session = active;
-        return session != null && session.recognitionEnabled && (russian.loading() || english.loading());
+        return VoiceModels.downloading() || session != null && session.recognitionEnabled && (russian.loading() || english.loading());
     }
 
     private final class SpeechWorker {
         final ArrayBlockingQueue<Frame> audio = new ArrayBlockingQueue<>(MAX_SPEAKERS * 50);
-        final String model;
+        final VoiceModels model;
         final boolean checkMusic;
         volatile Thread thread;
         volatile Thread prepared;
 
         boolean loading() {
             Thread current = thread;
-            return current != null && current.isAlive() && current != prepared;
+            return model.directory() != null && current != null && current.isAlive() && current != prepared;
         }
 
-        SpeechWorker(String model, boolean checkMusic) {
+        SpeechWorker(VoiceModels model, boolean checkMusic) {
             this.model = model;
             this.checkMusic = checkMusic;
         }
@@ -250,10 +259,12 @@ final class VoiceModeration {
                     speakers.clear();
                     session = active;
                 }
-                if (session == null) continue;
-                if (worker.prepared != Thread.currentThread()) {
+                if (session == null || !session.recognitionEnabled) continue;
+                if (worker.prepared != Thread.currentThread() && worker.model.directory() != null) {
                     speech.prepare();
                     if (Thread.currentThread() != worker.thread) break;
+                    speakers.values().forEach(Speaker::close);
+                    speakers.clear();
                     worker.prepared = Thread.currentThread();
                 }
                 if (frame != null && (frame.session != session || now - frame.at > TimeUnit.SECONDS.toNanos(5))) continue;

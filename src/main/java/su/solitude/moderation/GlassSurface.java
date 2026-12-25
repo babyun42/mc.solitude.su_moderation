@@ -3,10 +3,8 @@ package su.solitude.moderation;
 import com.mojang.blaze3d.pipeline.TextureTarget;
 import com.mojang.blaze3d.systems.RenderSystem;
 import com.mojang.blaze3d.vertex.VertexConsumer;
-import com.mojang.renderpearl.api.GpuFormat;
 import com.mojang.renderpearl.api.pipeline.RenderPipeline;
 import com.mojang.renderpearl.api.textures.FilterMode;
-import com.mojang.renderpearl.api.vertex.VertexFormat;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.navigation.ScreenRectangle;
@@ -18,22 +16,14 @@ import net.minecraft.resources.Identifier;
 /** A single rounded lens. Only the render thread touches the snapshot or the GPU. */
 public final class GlassSurface implements GuiElementRenderState {
     private static final Identifier SHADER = Identifier.fromNamespaceAndPath("solitude_moderation", "core/glass");
-    private static final RenderPipeline PIPELINE = RenderPipeline.builder(RenderPipelines.GUI_TEXTURED_SNIPPET)
-            .withLocation(Identifier.fromNamespaceAndPath("solitude_moderation", "pipeline/glass"))
-            .withVertexShader(SHADER).withFragmentShader(SHADER)
-            .withVertexBinding(0, VertexFormat.builder(0)
-                    .addAttribute("Position", GpuFormat.RGB32_FLOAT).addAttribute("Color", GpuFormat.RGBA8_UNORM)
-                    .addAttribute("UV0", GpuFormat.RG32_FLOAT).addAttribute("UV1", GpuFormat.RG16_SINT)
-                    .addAttribute("UV2", GpuFormat.RG16_SINT).addAttribute("UV3", GpuFormat.RG32_FLOAT)
-                    .addAttribute("LineWidth", GpuFormat.R32_FLOAT).build())
-            .build();
+    private static final RenderPipeline PIPELINE = SurfacePlatform.pipeline(SHADER, true);
     private static final int PAD = 8;
     private static TextureTarget snapshot;
     private static TextureSetup texture;
     private static volatile boolean unavailable;
     private static int idle;
 
-    static void register() { RenderPipelines.registerOptional(PIPELINE); }
+    static void register() { SurfacePlatform.register(PIPELINE); }
     static boolean available() { return !unavailable; }
 
     public static void beginFrame() {
@@ -50,15 +40,15 @@ public final class GlassSurface implements GuiElementRenderState {
     private static void prepare() {
         if (texture != null || unavailable) return;
         try {
-            if (RenderSystem.getCompiledPipelineNullable(PIPELINE) == null) throw new IllegalStateException("Glass shader unavailable");
+            if (!SurfacePlatform.valid(PIPELINE)) throw new IllegalStateException("Glass shader unavailable");
             var source = Minecraft.getInstance().gameRenderer.mainRenderTarget();
             var format = source.getColorTexture().getFormat();
             if (snapshot == null || snapshot.width != source.width || snapshot.height != source.height
                     || snapshot.getColorTexture().getFormat() != format) {
                 release();
-                snapshot = new TextureTarget("Solitude glass", source.width, source.height, format, null);
+                snapshot = SurfacePlatform.create(source);
             }
-            snapshot.copyColorFrom(source);
+            SurfacePlatform.copy(snapshot, source);
             texture = TextureSetup.singleTexture(snapshot.getColorTextureView(), RenderSystem.getSamplerCache().getClampToEdge(FilterMode.LINEAR));
             idle = 0;
         } catch (RuntimeException error) {
@@ -163,9 +153,6 @@ public final class GlassSurface implements GuiElementRenderState {
         // Two exactly representable 24-bit integers. See glass.vsh for the matching layout.
         int optics = theme.blur() | theme.refraction() << 8 | theme.density() << 16;
         int shape = finish.ordinal() | Math.round(hover * 31) << 3 | (128 + Math.round(tension * 6)) << 8 | Math.round(b.radius * 8) << 16;
-        out.addVertex(x + u, y + v, radius).setColor(color).setUv(u, v)
-                .setUv1(Math.round((b.x - x) * 16), Math.round((b.y - y) * 16))
-                .setUv2(Math.round(b.w * 16), Math.round(b.h * 16)).setUv3(optics, shape)
-                .setLineWidth(bridgeOffset);
+        SurfacePlatform.glass(out, x + u, y + v, radius, color, u, v, b.x - x, b.y - y, b.w, b.h, optics, shape, bridgeOffset);
     }
 }

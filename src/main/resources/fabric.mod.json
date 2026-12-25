@@ -12,12 +12,12 @@
   },
   "mixins": ["solitude_moderation.mixins.json"],
   "depends": {
-    "fabricloader": ">=0.20.1",
-    "minecraft": "26.3",
-    "java": ">=25",
-    "fabric-api": ">=0.169.0+26.3"
+    "fabricloader": ">=${loader}",
+    "minecraft": "${mc}",
+    "java": ">=${javaLevel}",
+    "fabric-api": ">=${api}"
   },
   "suggests": {
-    "modmenu": ">=21.0.0"
+    "modmenu": ">=${menu}"
   }
 }
